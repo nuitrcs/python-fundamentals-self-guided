@@ -1,0 +1,10 @@
+# Files the lessons write when you run them
+
+alice_clean.txt
+terriers.txt
+homework_report.txt
+
+# Notebook and editor leftovers
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
