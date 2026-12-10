@@ -1,19 +1,21 @@
 # Python Fundamentals: Self-Guided Lessons
 
-Jupyter notebooks that teach Python from the beginning, for researchers and students with no programming experience. Each lesson is a notebook with short explanations, code to run, and exercises with solutions. The lessons build on each other, so work through them in order, starting with Before You Start.
+This repo contains Jupyter notebooks that teach Python from the beginning, for researchers and students with limitted or no programming experience. Each lesson is a notebook with short explanations, code to run, and exercises with solutions. The lessons build on each other, so work through them in order, starting with Before You Start.
 
 The series' home on the Northwestern RCDS documentation site is [Python Fundamentals](https://rcdsdocs.it.northwestern.edu/tutorials/python/python-fundamentals.html).
 
 ## Start in Google Colab
 
-Google Colab runs the notebooks in your web browser, with nothing to install. You need a Google account, and a personal one works.
+Google Colab runs the notebooks in your web browser, with nothing to install. You need a Google account (a personal account is fine).
 
 1. Open [Before You Start](https://colab.research.google.com/github/nuitrcs/python-fundamentals-self-guided/blob/main/00-before-you-start.ipynb) in Colab.
-2. Choose File > Save a copy in Drive, and work in the copy that opens in a new tab. Colab doesn't save changes to a notebook opened from GitHub, so save a copy at the start of every lesson.
-3. If Colab warns that the notebook was not authored by Google, choose "Run anyway."
-4. At the end of each lesson, follow the Next Lesson link to the next notebook.
+2. Choose File > Save a copy in Drive, and work in the copy that opens in a new tab. Clicking the lesson links below open the notebooks from GitHub in Colab.  Colab doesn't save changes to a notebook opened from GitHub, so you should save a copy at the start of every lesson and work on that copy.
+3. If Colab warns that our notebook was not authored by Google, choose "Run anyway."  This is normal behavior.
+4. At the end of each lesson, you can follow the Next Lesson link to the next notebook.
 
-Use Colab only with code and data that can be public. It isn't approved for Northwestern research that uses non-public data.
+### Important note about data security
+
+Use Colab only with code and data that can be public. Colab is not approved for Northwestern research that uses non-public data.
 
 ## Lessons
 
@@ -46,7 +48,7 @@ Each title opens the lesson in Colab. Each file name opens the notebook here on 
 | 22. [Capstone Project: Build a Unit Conversion Calculator](https://colab.research.google.com/github/nuitrcs/python-fundamentals-self-guided/blob/main/22-capstone.ipynb) | [`22-capstone.ipynb`](22-capstone.ipynb) |
 | 23. [Capstone: One Possible Solution](https://colab.research.google.com/github/nuitrcs/python-fundamentals-self-guided/blob/main/23-capstone-solution.ipynb) | [`23-capstone-solution.ipynb`](23-capstone-solution.ipynb) |
 
-## Run the Notebooks on Your Own Computer
+## Alternatively, you can download and run the notebooks on your own computer
 
 1. Install Python and JupyterLab by following [Installing Python](https://rcdsdocs.it.northwestern.edu/tutorials/python/python-installation.html#python-install).
 2. Download this repository: click Code, then Download ZIP, and unzip the file. [Downloading Workshop Materials from GitHub](https://rcdsdocs.it.northwestern.edu/tutorials/git/workshop-materials.html#download-workshop-materials) walks through this step.
@@ -54,7 +56,7 @@ Each title opens the lesson in Colab. Each file name opens the notebook here on 
 
 Keep the data files in the same folder as the notebooks, because the lessons that use them read them from there.
 
-## Data Files
+## Data files
 
 Four lessons read data files stored beside the notebooks:
 
@@ -63,11 +65,3 @@ Four lessons read data files stored beside the notebooks:
 - `conversionMeasures.csv`: the capstone project and its solution (lessons 22 and 23).
 
 In Colab, each of those lessons opens with a cell that downloads the files it needs.
-
-## Editing the Lessons
-
-The notebooks are the lessons; nothing generates them. Edit them directly in JupyterLab, VS Code, or Colab. If you edit in Colab, download the `.ipynb` file and copy it into the repository instead of committing from Colab.
-
-Before committing a change, restart the kernel and run every cell, and check that the only errors are the ones the lesson raises on purpose. Then clear all outputs and save. The notebooks are stored without outputs so that learners see each result only when they run the cell themselves.
-
-If a lesson's title or file name changes, update the links to it in the other notebooks, in this README, and on the Python Fundamentals landing page.
